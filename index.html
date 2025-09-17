@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Guide: IGCSE Global Perspectives</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #333;
+        }
+        .bg-scholarly-blue {
+            background-color: #1a237e;
+        }
+        .text-scholarly-blue {
+            color: #1a237e;
+        }
+        .bg-scholarly-light-blue {
+            background-color: #e3f2fd;
+        }
+        .border-scholarly-blue {
+            border-color: #1a237e;
+        }
+        .tab-btn.active {
+            background-color: #1a237e;
+            color: white;
+        }
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        .topic-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <nav class="fixed top-0 left-0 w-full bg-white shadow-md z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-scholarly-blue">IGCSE Global Perspectives</a>
+            <div class="space-x-4">
+                <a href="#introduction" class="text-gray-600 hover:text-scholarly-blue">Introduction</a>
+                <a href="#skills" class="text-gray-600 hover:text-scholarly-blue">Skills</a>
+                <a href="#assessment" class="text-gray-600 hover:text-scholarly-blue">Assessment</a>
+                <a href="#topics" class="text-gray-600 hover:text-scholarly-blue">Topics</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-24 pb-12">
+        <div class="container mx-auto px-4 space-y-20">
+
+            <section id="introduction" class="bg-white p-8 rounded-xl shadow-lg">
+                <h2 class="text-4xl font-bold mb-6 text-scholarly-blue">Welcome to IGCSE Global Perspectives</h2>
+                <p class="text-gray-700 leading-relaxed text-lg">
+                    Cambridge IGCSE Global Perspectives is a unique and exciting subject that teaches you how to think critically about the world's most pressing issues. Instead of focusing on rote memorization, you'll learn to analyze different viewpoints, collaborate with others, and develop your own informed opinions. This subject is all about understanding how local issues can have a global impact and how to become a more engaged and responsible global citizen.
+                </p>
+            </section>
+
+            <section id="skills" class="bg-scholarly-light-blue p-8 rounded-xl shadow-lg">
+                <h2 class="text-4xl font-bold mb-8 text-scholarly-blue">Skills You'll Develop</h2>
+                <p class="text-gray-700 leading-relaxed text-lg mb-6">
+                    This subject is built around five core skills that will be essential for your success in academics and beyond. Click the tabs to learn more about each one.
+                </p>
+
+                <div class="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-4 mb-8">
+                    <button class="tab-btn active bg-scholarly-blue text-white font-semibold py-3 px-6 rounded-lg transition-colors" data-tab="analysis">Research, Analysis, and Evaluation</button>
+                    <button class="tab-btn bg-white text-scholarly-blue font-semibold py-3 px-6 rounded-lg border border-scholarly-blue transition-colors" data-tab="reflection">Reflection</button>
+                    <button class="tab-btn bg-white text-scholarly-blue font-semibold py-3 px-6 rounded-lg border border-scholarly-blue transition-colors" data-tab="collaboration">Collaboration</button>
+                    <button class="tab-btn bg-white text-scholarly-blue font-semibold py-3 px-6 rounded-lg border border-scholarly-blue transition-colors" data-tab="communication">Communication</button>
+                    <button class="tab-btn bg-white text-scholarly-blue font-semibold py-3 px-6 rounded-lg border border-scholarly-blue transition-colors" data-tab="synthesis">Synthesis</button>
+                </div>
+
+                <div id="analysis" class="tab-content active p-6 bg-white rounded-lg shadow-inner">
+                    <h3 class="text-2xl font-bold mb-3 text-scholarly-blue">Research, Analysis, and Evaluation</h3>
+                    <p class="text-gray-700">You will learn how to gather information from a wide range of sources, analyze the validity of arguments, and evaluate the credibility of evidence. This skill is crucial for understanding different perspectives on a topic.</p>
+                </div>
+                <div id="reflection" class="tab-content p-6 bg-white rounded-lg shadow-inner">
+                    <h3 class="text-2xl font-bold mb-3 text-scholarly-blue">Reflection</h3>
+                    <p class="text-gray-700">Reflection involves thinking about your own learning process. You'll assess the strengths and weaknesses of your work, and consider how your understanding of a topic has developed over time.</p>
+                </div>
+                <div id="collaboration" class="tab-content p-6 bg-white rounded-lg shadow-inner">
+                    <h3 class="text-2xl font-bold mb-3 text-scholarly-blue">Collaboration</h3>
+                    <p class="text-gray-700">The ability to work effectively in a team is a key part of this subject. You will learn to cooperate with peers, share ideas respectfully, and contribute to a shared outcome in a group setting.</p>
+                </div>
+                <div id="communication" class="tab-content p-6 bg-white rounded-lg shadow-inner">
+                    <h3 class="text-2xl font-bold mb-3 text-scholarly-blue">Communication</h3>
+                    <p class="text-gray-700">You will practice communicating your ideas clearly and effectively, both in writing and through presentations. This includes structuring arguments logically and presenting your findings to an audience.</p>
+                </div>
+                <div id="synthesis" class="tab-content p-6 bg-white rounded-lg shadow-inner">
+                    <h3 class="text-2xl font-bold mb-3 text-scholarly-blue">Synthesis</h3>
+                    <p class="text-gray-700">Synthesis is the skill of bringing together different perspectives and information to form a new, cohesive argument. You'll learn to create a well-rounded and sophisticated understanding of a topic by combining multiple viewpoints.</p>
+                </div>
+            </section>
+
+            <section id="assessment" class="bg-white p-8 rounded-xl shadow-lg">
+                <h2 class="text-4xl font-bold mb-6 text-scholarly-blue">How You Will Be Assessed</h2>
+                <p class="text-gray-700 leading-relaxed text-lg mb-8">
+                    Your final grade is based on three components, each contributing to your overall performance.
+                </p>
+                <div class="flex flex-col lg:flex-row items-center justify-between space-y-8 lg:space-y-0 lg:space-x-8">
+                    <div class="w-full lg:w-1/2">
+                        <canvas id="assessmentChart" class="w-full"></canvas>
+                    </div>
+                    <div class="w-full lg:w-1/2 space-y-6">
+                        <div class="bg-gray-50 p-6 rounded-lg border-l-4 border-scholarly-blue shadow-sm">
+                            <h3 class="text-2xl font-bold text-gray-800">Component 1: Written Exam</h3>
+                            <p class="text-gray-600 mt-2">
+                                **Weighting: 35%**
+                                <br>
+                                This is a written exam that tests your ability to analyze and evaluate arguments and evidence presented in a series of source materials. You will need to demonstrate your critical thinking and evaluation skills.
+                            </p>
+                        </div>
+                        <div class="bg-gray-50 p-6 rounded-lg border-l-4 border-scholarly-blue shadow-sm">
+                            <h3 class="text-2xl font-bold text-gray-800">Component 2: Individual Report</h3>
+                            <p class="text-gray-600 mt-2">
+                                **Weighting: 30%**
+                                <br>
+                                You will choose a topic and conduct your own research to create a detailed individual report. This component assesses your research, analysis, and communication skills.
+                            </p>
+                        </div>
+                        <div class="bg-gray-50 p-6 rounded-lg border-l-4 border-scholarly-blue shadow-sm">
+                            <h3 class="text-2xl font-bold text-gray-800">Component 3: Team Project</h3>
+                            <p class="text-gray-600 mt-2">
+                                **Weighting: 35%**
+                                <br>
+                                In this component, you will work with a team to investigate a global issue, collaborate on a solution, and present your findings. This assesses your teamwork and communication skills.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="topics" class="bg-scholarly-light-blue p-8 rounded-xl shadow-lg">
+                <h2 class="text-4xl font-bold mb-6 text-scholarly-blue">Topics for Exploration</h2>
+                <p class="text-gray-700 leading-relaxed text-lg mb-8">
+                    The syllabus offers a wide range of topics that are relevant to the world today. Use the search bar to find a topic that interests you, and click on any card to learn more.
+                </p>
+
+                <div class="relative mb-8">
+                    <input type="text" id="topic-search" placeholder="Search for a topic..." class="w-full py-3 pl-12 pr-4 rounded-full border border-gray-300 focus:outline-none focus:ring-2 focus:ring-scholarly-blue focus:border-transparent">
+                    <svg class="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                </div>
+
+                <div id="topic-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                    </div>
+                
+                <div id="no-results" class="hidden text-center text-gray-500 mt-8">
+                    <p class="text-xl">No topics found. Try a different search term.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+    
+    <div id="topic-modal" class="fixed inset-0 bg-gray-900 bg-opacity-75 hidden flex items-center justify-center p-4 z-50">
+        <div class="bg-white rounded-lg p-8 w-full max-w-2xl shadow-xl transform transition-all scale-95 duration-300">
+            <div class="flex justify-between items-start mb-4">
+                <h3 id="modal-title" class="text-3xl font-bold text-scholarly-blue"></h3>
+                <button id="close-modal-btn" class="text-gray-500 hover:text-gray-800 transition-colors">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+            <p id="modal-explanation" class="text-gray-700 mb-4"></p>
+            <p id="modal-example" class="text-gray-500 italic"></p>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Assessment Chart
+            const ctx = document.getElementById('assessmentChart').getContext('2d');
+            const assessmentChart = new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Written Exam (35%)', 'Individual Report (30%)', 'Team Project (35%)'],
+                    datasets: [{
+                        data: [35, 30, 35],
+                        backgroundColor: ['#1a237e', '#4fc3f7', '#81d4fa'],
+                        hoverOffset: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    plugins: {
+                        legend: {
+                            position: 'top',
+                            labels: {
+                                font: {
+                                    size: 14
+                                }
+                            }
+                        },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    let label = context.label || '';
+                                    if (label) {
+                                        label += ': ';
+                                    }
+                                    if (context.parsed !== null) {
+                                        label += context.parsed + '%';
+                                    }
+                                    return label;
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+
+            // Skills Tabs
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            const tabContents = document.querySelectorAll('.tab-content');
+
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    tabBtns.forEach(b => {
+                        b.classList.remove('active', 'bg-scholarly-blue', 'text-white');
+                        b.classList.add('bg-white', 'text-scholarly-blue', 'border', 'border-scholarly-blue');
+                    });
+                    tabContents.forEach(c => c.classList.remove('active'));
+
+                    btn.classList.add('active', 'bg-scholarly-blue', 'text-white');
+                    btn.classList.remove('bg-white', 'text-scholarly-blue', 'border', 'border-scholarly-blue');
+                    
+                    const targetTab = document.getElementById(btn.dataset.tab);
+                    targetTab.classList.add('active');
+                });
+            });
+
+            // Topics Data & Logic
+            const topics = [
+                { name: "Arts in society", explanation: "Exploring the role of art, music, and literature in shaping cultures and social change across the world.", example: "Examine how street art movements in different countries reflect political and social commentary." },
+                { name: "Change in culture and communities", explanation: "Investigating how traditions, identities, and social structures evolve in response to global forces.", example: "Analyze the impact of social media on traditional community practices in a specific region." },
+                { name: "Climate change, energy and resources", explanation: "Examining the interconnected challenges of climate change, sustainable energy, and resource management.", example: "Compare the national policies of different countries on transitioning to renewable energy." },
+                { name: "Conflict and peace", explanation: "Studying the root causes of conflict, from political to economic, and the strategies for achieving and maintaining peace.", example: "Analyze the role of international organizations in promoting peace and resolving regional conflicts." },
+                { name: "Development, trade and aid", explanation: "Looking at the dynamics of international trade and foreign aid and their impact on a nation's development.", example: "Discuss the effectiveness of microfinance as a tool for economic development in a developing country." },
+                { name: "Digital world", explanation: "Investigating the impact of the internet and digital technology on society, privacy, and global connections.", example: "Debate the balance between technological innovation and data privacy in a digital world." },
+                { name: "Education for all", explanation: "Analyzing the global challenge of providing quality education to everyone, regardless of their background or location.", example: "Compare the educational approaches of different countries in promoting critical thinking and creativity." },
+                { name: "Employment", explanation: "Exploring the changing nature of work, unemployment, and the global job market.", example: "Discuss how automation and artificial intelligence are impacting future employment opportunities." },
+                { name: "Environment, pollution and conservation", explanation: "Examining global environmental issues, from pollution to biodiversity loss, and the efforts to protect natural habitats.", example: "Investigate the global plastic pollution problem and propose international solutions." },
+                { name: "Globalisation", explanation: "Studying the increasing interconnectedness of the world's economies, cultures, and populations.", example: "Analyze the cultural impact of multinational corporations on local communities." },
+                { name: "Health and wellbeing", explanation: "Analyzing global health challenges, from infectious diseases to mental health, and the strategies to improve public health.", example: "Investigate the global response to a recent pandemic and its social and economic effects." },
+                { name: "Law and criminality", explanation: "Studying the nature of crime, justice systems, and the challenges of international law enforcement.", example: "Analyze the global problem of human trafficking and the legal frameworks designed to combat it." },
+                { name: "Media and communication", explanation: "Investigating the role of traditional and new media in shaping public opinion and global discourse.", example: "Discuss how social media has changed the way political movements are organized and spread globally." },
+                { name: "Migration and urbanisation", explanation: "Analyzing trends in human migration and the growth of cities, and their social, economic, and political effects.", example: "Discuss the challenges and benefits of international migration for both host and origin countries." },
+                { name: "Political power and action", explanation: "Exploring how political power is exercised and the ways in which citizens can participate in political change.", example: "Examine the effectiveness of peaceful protests in bringing about political reform." },
+                { name: "Poverty and inequality", explanation: "Examining the causes and consequences of global poverty and social inequality, and potential solutions.", example: "Compare different approaches to poverty reduction, such as microfinance versus direct aid." },
+                { name: "Social identity and inclusion", explanation: "Studying how social groups are formed and the challenges of promoting inclusion and celebrating diversity in a global context.", example: "Analyze how a specific global event has affected the social identity of a group of people." },
+                { name: "Sport and recreation", explanation: "Exploring the global business of sports, its cultural impact, and the role it plays in diplomacy and social change.", example: "Examine the economic and social legacy of major international sporting events, like the Olympic Games." },
+                { name: "Technology, industry and innovation", explanation: "Investigating the impact of new technologies and industrial changes on economies and societies.", example: "Analyze the ethical considerations of artificial intelligence in the workplace." },
+                { name: "Transport, travel and tourism", explanation: "Studying the global impact of travel and tourism on economies, cultures, and the environment.", example: "Discuss the challenges of sustainable tourism in a popular destination." },
+                { name: "Values and beliefs", explanation: "Investigating the origins and impacts of different belief systems and cultural values around the world.", example: "Explore how different cultural values influence attitudes towards human rights." },
+                { name: "Water, food and agriculture", explanation: "Focusing on the interconnected challenges of providing essential resources to a growing global population.", example: "Discuss how political stability is influenced by a country's access to water resources." },
+            ];
+
+            const topicGrid = document.getElementById('topic-grid');
+            const topicSearch = document.getElementById('topic-search');
+            const noResults = document.getElementById('no-results');
+            const modal = document.getElementById('topic-modal');
+            const modalTitle = document.getElementById('modal-title');
+            const modalExplanation = document.getElementById('modal-explanation');
+            const modalExample = document.getElementById('modal-example');
+            const closeModalBtn = document.getElementById('close-modal-btn');
+
+            const renderTopics = (searchTerm = '') => {
+                topicGrid.innerHTML = '';
+                const filteredTopics = topics.filter(topic => 
+                    topic.name.toLowerCase().includes(searchTerm.toLowerCase()) || 
+                    topic.explanation.toLowerCase().includes(searchTerm.toLowerCase()) ||
+                    topic.example.toLowerCase().includes(searchTerm.toLowerCase())
+                );
+
+                if (filteredTopics.length === 0) {
+                    noResults.classList.remove('hidden');
+                } else {
+                    noResults.classList.add('hidden');
+                }
+
+                filteredTopics.forEach((topic, index) => {
+                    const card = document.createElement('div');
+                    card.className = 'topic-card bg-white p-4 rounded-lg shadow-md flex items-center justify-center text-center h-24 cursor-pointer hover:shadow-lg transition-shadow';
+                    card.innerHTML = `<h3 class="font-semibold text-gray-800">${topic.name}</h3>`;
+                    card.onclick = () => showTopicModal(topic);
+                    topicGrid.appendChild(card);
+                });
+            };
+            
+            const showTopicModal = (topic) => {
+                modalTitle.textContent = topic.name;
+                modalExplanation.textContent = topic.explanation;
+                modalExample.textContent = `Example: ${topic.example}`;
+                modal.classList.remove('hidden');
+            };
+
+            const hideTopicModal = () => {
+                modal.classList.add('hidden');
+            };
+
+            closeModalBtn.addEventListener('click', hideTopicModal);
+            modal.addEventListener('click', (e) => {
+                if (e.target.id === 'topic-modal') hideTopicModal();
+            });
+
+            topicSearch.addEventListener('input', (e) => renderTopics(e.target.value));
+            renderTopics();
+        });
+    </script>
+</body>
+</html>
